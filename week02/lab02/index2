@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise Two - Layout</title>
+</head>
+<body>
+<header>
+    <h1>Emily Hillick</h1>
+</header>
+<main>
+    <h2>Computer Forensics and Security (SE602) at SETU.</h2>
+    <p>I like this course. I like coding.</p>
+    <footer><i>Emily Hillick &copy;</i></footer>
+</main>
+
+</body>
+</html>
