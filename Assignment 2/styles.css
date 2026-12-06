@@ -1,0 +1,301 @@
+
+/* reference: "The Only CSS Layout Guide You'll Ever Need" https://www.youtube.com/watch?v=i1FeOOhNnwU */
+
+
+body {
+    background-color: #fff5f8;
+    color: #59434d;
+    font-family: "Trebuchet MS", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+header {
+    background-color: #fce4ec;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #f5ccda;
+}
+
+header h1 {
+    color: #c77d9b;
+    font-size: 34px;
+    letter-spacing: 2px;
+}
+
+
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 0;
+}
+
+nav a {
+    color: #a65f7d;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e58eae;
+    text-decoration: underline;
+}
+
+
+
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #f8dce6;
+    border-radius: 18px;
+}
+
+
+
+
+h2 {
+    color: #d17f9e;
+    font-size: 25px;
+}
+
+
+
+#welcome {
+    text-align: center;
+    background-color: #fffafd;
+}
+
+
+figure {
+    text-align: center;
+    margin: 25px auto;
+}
+
+figure img {
+    max-width: 100%;
+    width: 350px;
+    height: auto;
+    border-radius: 18px;
+    border: 4px solid #f8dce6;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #aa8292;
+    margin-top: 10px;
+}
+
+
+
+blockquote {
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    padding: 30px;
+    color: #bd7895;
+    background-color: #fceaf1;
+    border-radius: 18px;
+}
+
+
+
+body > footer {
+    background-color: #fce4ec;
+    text-align: center;
+    padding: 20px;
+    color: #a65f7d;
+}
+
+
+/* AI reference: ChatGPT GPT-6. Prompt: Add beginner-friendly CSS to extend my existing pink personal website stylesheet, including a Flexbox form and Fomantic UI overrides that match the original design. */
+
+.hello-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 0;
+    padding: 0;
+}
+
+.form-row label,
+.form-row legend {
+    color: #a65f7d;
+    font-weight: bold;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 15px;
+    color: #59434d;
+    padding: 12px;
+    border: 1px solid #edc5d5;
+    border-radius: 10px;
+    background-color: #fffafd;
+}
+
+.choice-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.choice-row label {
+    font-weight: normal;
+}
+
+.form-row button {
+    background-color: #c77d9b;
+    color: white;
+    border: 0;
+    border-radius: 12px;
+    padding: 13px 22px;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-row button:hover {
+    background-color: #a65f7d;
+}
+
+/* Fomantic UI page styles */
+.fomantic-page {
+    margin-top: 35px !important;
+    margin-bottom: 40px !important;
+}
+
+
+.site-menu.ui.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+    margin: 15px 0 0 0;
+    padding: 0;
+}
+
+.site-menu.ui.menu .item {
+    color: #a65f7d;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+.site-menu.ui.menu .item:hover,
+.site-menu.ui.menu .active.item {
+    color: #e58eae;
+    background-color: transparent;
+}
+.site-menu.ui.menu .item:before {
+    display: none !important;
+}
+
+.site-menu.ui.menu {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+.fomantic-panel {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #f8dce6;
+    border-radius: 18px;
+}
+
+.ui.pink.table {
+    border-color: #f3cbd9;
+}
+
+.ui.pink.table thead th {
+    background-color: #fce4ec;
+    color: #a65f7d;
+}
+
+.ui.pink.label {
+    background-color: #c77d9b !important;
+    color: white !important;
+}
+
+.ui.card.pink-card {
+    border: 1px solid #f8dce6;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(166, 95, 125, 0.12);
+}
+
+.ui.card.pink-card .header {
+    color: #c77d9b;
+}
+
+.ui.card.pink-card .description {
+    color: #59434d;
+}
+
+.image-caption {
+    color: #aa8292;
+    text-align: center;
+    font-size: 14px;
+}
+
+.pink-accordion.ui.accordion .title {
+    color: #a65f7d;
+    background-color: #fff5f8;
+}
+
+.pink-accordion.ui.accordion .title.active {
+    color: #c77d9b;
+}
+
+.pink-accordion.ui.accordion .content {
+    color: #59434d;
+}
+
+@media (max-width: 700px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .choice-row {
+        flex-direction: column;
+    }
+
+    .fomantic-page {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+}
+
+

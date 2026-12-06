@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Things | My Little Corner</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Little Corner ♡</h1>
+        <p>A little bit about my life, travels and favourite things.</p>
+
+        <nav class="ui stackable menu site-menu">
+        <a class="item" href="index.html">Home</a>
+        <a class="item" href="about.html">About Me</a>
+        <a class="item" href="travel.html">Travel</a>
+        <a class="item" href="interests.html">My Interests</a>
+        <a class="item" href="feedback.html">Say Hello</a>
+        <a class="item" href="destinations.html">Destinations</a>
+        <a class="active item" href="memories.html">Little Things</a>
+        </nav>
+    </header>
+
+    <main class="ui container fomantic-page">
+
+        <section id="welcome">
+            <h2>Little Things I Love ☆</h2>
+            <p>Some of my favourite things are simple: a nice coffee, a new place to explore or spending time with animals.</p>
+        </section>
+
+        <!-- AI reference: ChatGPT GPT-6. Prompt: Create a beginner-level Fomantic UI page for my pink personal website, using a responsive grid, cards, images and one additional Fomantic UI component. -->
+       
+        <div class="ui stackable three column grid">
+            <div class="column">
+                <div class="ui fluid card pink-card">
+                    <div class="content">
+         <div class="header">Coffee Shops</div>
+                        <div class="description">I enjoy finding independent cafés and trying new coffee drinks.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="ui fluid card pink-card">
+                    <div class="content">
+                        <div class="header">Travelling</div>
+                        <div class="description">I love visiting new countries and collecting memories along the way.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="ui fluid card pink-card">
+                    <div class="image">
+                         <img src="images/meimei.jpg" alt="A cat">
+
+                    </div>
+                    <div class="content">
+                        <div class="header">Animals</div>
+                        <div class="description">I have always loved animals and enjoy learning about them.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="fomantic-panel">
+            <h2>A Few More Things</h2>
+            <p>Click each heading to read a little more.</p>
+
+            <!-- AI reference: ChatGPT GPT-6. Prompt: Add a beginner-level Fomantic UI accordion as an additional component on my personal website. -->
+            <!-- New Fomantic UI component: accordion. -->
+            <div class="ui styled fluid accordion pink-accordion">
+                <div class="title">
+                    <i class="dropdown icon"></i>
+                    Travel and aviation
+                </div>
+                <div class="content">
+                    <p>I enjoy discovering new countries and I am also interested in aircraft and aviation museums.</p>
+                </div>
+
+                <div class="title">
+                    <i class="dropdown icon"></i>
+                    Animals and pets
+                </div>
+                <div class="content">
+                    <p>I love spending time with my pets and learning about different animals, including bugs and sea animals. People don't tend to give either as much thought as standard pets like cats or dogs.</p>
+                </div>
+
+                <div class="title">
+                    <i class="dropdown icon"></i>
+                    Coffee and cafés
+                </div>
+                <div class="content">
+                    <p>I enjoy trying different drinks and finding cosy cafés when I visit somewhere new.</p>
+                </div>
+            </div>
+        </section>
+
+        <p><a href="index.html">← Back to the homepage</a></p>
+
+    </main>
+
+    <footer>
+        <p>Thank you for visiting my little corner!</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.js"></script>
+    <script>
+        $('.ui.accordion').accordion();
+    </script>
+</body>
+</html>

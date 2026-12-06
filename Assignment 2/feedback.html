@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Say Hello | My Little Corner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Little Corner ♡</h1>
+        <p>A little bit about my life, travels and favourite things.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                <li><a href="interests.html">My Interests</a></li>
+                <li><a href="feedback.html">Say Hello</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="memories.html">Little Things</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome">
+            <h2>Say Hello ♡</h2>
+            <p>I'd love to hear a little bit about you and what you enjoy!</p>
+        </section>
+
+        <section>
+            <h2>A Little Form</h2>
+
+            <!-- AI reference: ChatGPT GPT-6. Prompt: Create a beginner-level HTML form for my personal website, using my existing pink style, Flexbox layout and HTML validation attributes. -->
+            <form class="hello-form" action="#" method="get">
+
+                <div class="form-row">
+                    <label for="visitor-name">Your name</label>
+                    <input type="text" id="visitor-name" name="visitor-name"
+                           placeholder="Enter your name" required
+                           pattern="[A-Za-z ]{2,30}"
+                           title="Please enter 2 to 30 letters.">
+                </div>
+
+                <div class="form-row">
+                    <label for="visitor-age">Your age</label>
+                    <input type="number" id="visitor-age" name="visitor-age"
+                           min="13" max="100" required
+                           title="Please enter an age between 13 and 100.">
+                </div>
+
+                <div class="form-row">
+                    <label for="favourite-interest">What do you enjoy most?</label>
+                    <select id="favourite-interest" name="favourite-interest" required>
+                        <option value="">Please choose one</option>
+                        <option value="travel">Travelling</option>
+                        <option value="animals">Animals</option>
+                        <option value="coffee">Coffee and cafés</option>
+                        <option value="aviation">Aviation</option>
+                        <option value="other">Something else</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-row">
+                    <legend>Do you enjoy travelling?</legend>
+                    <div class="choice-row">
+                        <label><input type="radio" name="travelling" value="yes" required> Yes</label>
+                        <label><input type="radio" name="travelling" value="sometimes"> Sometimes</label>
+                        <label><input type="radio" name="travelling" value="no"> Not really</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-row">
+                    <legend>Which of these do you like?</legend>
+                    <div class="choice-row">
+                        <label><input type="checkbox" name="likes" value="coffee"> Coffee</label>
+                        <label><input type="checkbox" name="likes" value="animals"> Animals</label>
+                        <label><input type="checkbox" name="likes" value="history"> History</label>
+                        <label><input type="checkbox" name="likes" value="travel"> Travel</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-row">
+                    <label for="visitor-email">Email address (optional)</label>
+                    <input type="email" id="visitor-email" name="visitor-email"
+                           placeholder="name@example.com">
+                </div>
+
+                <div class="form-row">
+                    <label for="message">A little message</label>
+                    <textarea id="message" name="message" rows="4"
+                              placeholder="Write something here..." maxlength="300"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit">Send message ♡</button>
+                </div>
+
+            </form>
+        </section>
+
+        <p><a href="index.html">← Back to the homepage</a></p>
+    </main>
+
+    <footer>
+        <p>Thank you for visiting my little corner!</p>
+    </footer>
+
+</body>
+</html>
